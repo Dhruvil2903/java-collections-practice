@@ -3,7 +3,7 @@ package collectionPractice.beginner;
 
 import java.util.*;
 
-public class CountFrequency {
+public class Problem02_CountFrequency {
 
     public static Map<Integer, Integer> countFrequency(List<Integer> userIds){
 

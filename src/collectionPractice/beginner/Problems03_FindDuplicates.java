@@ -2,7 +2,7 @@ package collectionPractice.beginner;
 
 import java.util.*;
 
-public class FindDuplicates {
+public class Problems03_FindDuplicates {
 
     public static Set<Integer> findDuplicates(List<Integer> numbers){
 

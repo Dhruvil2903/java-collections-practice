@@ -2,7 +2,7 @@ package collectionPractice.beginner;
 
 import java.util.*;
 
-public class RemoveDuplicates {
+public class Problem01_RemoveDuplicates {
     public static List<Integer> removeDuplicates(List<Integer> numbers){
 
         Set<Integer> uniqueElements = new LinkedHashSet<>(numbers);
